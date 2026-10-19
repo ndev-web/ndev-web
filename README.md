@@ -1,5 +1,7 @@
 ## Howdy! 🤠
 
+I'm a Senior Software Engineer, currently building a solution for his own problem.
+
 #### Professional Specialization(s):
 
 ![](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)
